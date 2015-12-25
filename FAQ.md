@@ -1,6 +1,30 @@
 ### FAQ Page
 
 This is the FAQ page. Here we will post answers to common questions and fixes to common errors.
-If you have a problem, search for it here. We might have a fix
+If you have a problem, search for it here. We might have a fix.
+Questions:
 
-** Work in Progress **
+## I get the following error: "EPERM: operation not permitted..."
+**Answer: Close Discord and run the installer again. It *should* work**
+
+## I found a problem! When will it be fixed?
+**Answer: Never, if you don't send an issue here (use the tab Issues on the top of the page)**
+
+### Which emotes does BetterDiscord support?
+**Answer: The list is over here - http://betterdiscord.net/emotes**
+
+## How to uninstall BetterDiscord?
+**Answer: Since BetterDiscord doesn't have an uninstall button like most programs, you need to uninstall it by deleting some folders (Note that I am working on a .bat script to automatically delete those for you)**
+- %appdata%\BetterDiscord
+- %localappdata%\Discord\app-x.x.xxx\resources\node_modules\BetterDiscord
+- %localappdata%\Discord\app-x.x.xxx\resources\app
+
+## I hate the christmas decorations! How can I remove them?!
+**Answer: It's actually very simple. Just add this code to your Custom CSS**
+`nodecor{} nobottomsnow{} nosnow{} nosantasled{}`  
+
+## I love the christmas decorations! Is it possible to have them everywhere?
+**Answer: That is simple too! Add this code to your CSS again:**
+`snow{}`
+
+*If there are any frequently asked questions that I haven't covered let me know!*

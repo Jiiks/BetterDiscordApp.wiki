@@ -8,7 +8,7 @@ Enhances the BetterDiscord Plugin API! Download: http://bit.ly/1NTSrl0
 Adds functionality to see more information about users! Download: http://bit.ly/1OWHY87
 
 # Quoting
-Quoting in Discord! Download: http://bit.ly/1mnYG9e
+Quoting in Discord! Download: http://bit.ly/1TnI9x9
 
 # Block User
 Adds block functionality to the user menu! Download: http://bit.ly/1OWImU1
@@ -21,9 +21,6 @@ Adds a scrollbar to guilds/servers list! Download: http://bit.ly/1UeWjkc
 
 # Matrix Wallpaper
 Gives body matrix code rain effect! Download: http://bit.ly/1RPstoH
-
-# Quoting (Old)
-Quoting in Discord! Download: http://bit.ly/1TnI9x9
 
 # Skype Emos
 A plugin for BetterDiscord that brings some of the Skype Emos to Discord! Download: http://bit.ly/1NTTaCA

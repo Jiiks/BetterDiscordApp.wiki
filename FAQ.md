@@ -26,4 +26,8 @@ It's actually very simple. Just add this code to your Custom CSS
 Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
 Solution 2: If that doesn't work, download this file (http://bit.ly/1YLoLRk), and put it in `%appdata%\BetterDiscord`
 
+## How do I install a theme/plugin
+To install a plugin, download the file, and put it in `%appdata%\BetterDiscord\plugins`                             
+The same goes for themes, but you need to put them in `%appdata%\BetterDiscord\themes`
+
 *If there are any frequently asked questions that I haven't covered let me know!*

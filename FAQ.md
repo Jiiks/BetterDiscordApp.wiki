@@ -22,10 +22,6 @@ Answer: Since BetterDiscord doesn't have an uninstall button like most programs,
 It's actually very simple. Just add this code to your Custom CSS                   
 `nodecor{} nobottomsnow{} nosnow{} nosantasled{}`  
 
-## I love the christmas decorations! Is it possible to have them everywhere?
-That is simple too! Add this code to your CSS again:
-`snow{}`
-
 ## I get a JavaScript error on startup!
 Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
 Solution 2: If that doesn't work, download this file (http://bit.ly/1YLoLRk), and put it in `%appdata%\BetterDiscord`

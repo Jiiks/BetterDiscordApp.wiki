@@ -7,12 +7,6 @@ Enhances the BetterDiscord Plugin API! Download: http://bit.ly/1NTSrl0
 # User Info
 Adds functionality to see more information about users! Download: http://bit.ly/1OWHY87
 
-# Firework Plugin
-Adds a crazy firework to your client! Download: http://bit.ly/1YLvIBW
-
-# Force Link Preview
-Forces link/image/video previews to showup even when the channel has it disabled! Download: http://bit.ly/1mNExtV
-
 # Quoting
 Quoting in Discord! Download: http://bit.ly/1mnYG9e
 

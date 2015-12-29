@@ -19,7 +19,7 @@ Answer: Since BetterDiscord doesn't have an uninstall button like most programs,
 - %localappdata%\Discord\app-x.x.xxx\resources\app
 
 ## I hate the christmas decorations! How can I remove them?!
-Answer: It's actually very simple. Just add this code to your Custom CSS
+Answer: It's actually very simple. Just add this code to your Custom CSS                   
 `nodecor{} nobottomsnow{} nosnow{} nosantasled{}`  
 
 ## I love the christmas decorations! Is it possible to have them everywhere?

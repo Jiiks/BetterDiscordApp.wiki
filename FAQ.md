@@ -27,7 +27,7 @@ Answer: That is simple too! Add this code to your CSS again:
 `snow{}`
 
 ## I get a JavaScript error on startup!
-Solution 1: Delete all the files in `%appdata%\BetterDiscord`
+Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
 Solution 2: If that doesn't work, download this file (adding it in a minute), and put it in `%appdata%\BetterDiscord`
 
 *If there are any frequently asked questions that I haven't covered let me know!*

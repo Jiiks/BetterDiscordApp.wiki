@@ -12,7 +12,7 @@ Changes Discord colors to blue and adds a nice flag on the bottom right! Downloa
 ![](http://i.imgur.com/KCZJ14W.png)
 
 # Helpful Icons
-Apparently it adds useful icons to links. Usage is unknown! Download: http://bit.ly/1NTMSTv
+Adds useful icons to links! Download: http://bit.ly/1NTMSTv
 
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 # Rounded Glass

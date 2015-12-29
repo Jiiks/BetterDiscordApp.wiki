@@ -1,7 +1,7 @@
 This is a list of tutorials for BetterDiscord!                                                                       
 To add yours, PM me here or in Discord! (I am DoNotSpamPls)
 
-# Remove unnecessary files (by @Bluscream)
+# Remove unnecessary files
 
 If you installed manually you may end up having way more files in your Discord folder then you need.
 
@@ -14,3 +14,5 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 * betterdiscord.js
 * config.json
 * Utils.js
+
+Tutorial by @Bluscream

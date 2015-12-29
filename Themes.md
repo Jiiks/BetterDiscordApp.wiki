@@ -14,7 +14,7 @@ Changes Discord colors to blue and adds a nice flag on the bottom right! Downloa
 # Helpful Icons
 Apparently it adds useful icons to links. Usage is unknown! Download: http://bit.ly/1NTMSTv
 
-*No screenshot*
+![Screenshot](http://i.imgur.com/QRq73D3.png)
 # Rounded Glass
 Adds a metal background and rounds everything with glass! Download: http://bit.ly/1MEHFwS
 

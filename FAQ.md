@@ -28,6 +28,6 @@ That is simple too! Add this code to your CSS again:
 
 ## I get a JavaScript error on startup!
 Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
-Solution 2: If that doesn't work, download this file (https://github.com/DoNotSpamPls/BetterDiscordFiles/releases/download/1.0/emotes_twitch_subscriber.json), and put it in `%appdata%\BetterDiscord`
+Solution 2: If that doesn't work, download this file (http://bit.ly/1mg3fDo), and put it in `%appdata%\BetterDiscord`
 
 *If there are any frequently asked questions that I haven't covered let me know!*

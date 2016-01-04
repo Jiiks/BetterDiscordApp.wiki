@@ -31,3 +31,7 @@ To install a plugin, download the file, and put it in `%appdata%\BetterDiscord\p
 The same goes for themes, but you need to put them in `%appdata%\BetterDiscord\themes`
 
 *If there are any frequently asked questions that I haven't covered let me know!*
+
+## Where's `%appdata%\BetterDiscord\` on OS X?
+Its equivalent is `~/Library/Preferences/BetterDiscord/`.  
+From Finder do `CMD + Shift + G` and type `~/Library/Preferences/BetterDiscord/`. There should be the `plugin` and `theme` folders if BetterDiscord is installed.

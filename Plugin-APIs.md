@@ -34,6 +34,10 @@ BetterAPI.addUserLabel("divID", "label", "<html>");
 BetterAPI.addUserLink(divID, id1, href1, text1, [id2, href2, text2]);
 BetterAPI.addUserButton("btn", "divID", "text");
 BetterAPI.changeUserInfo("email", "password", "nickname", ["avatar" BetterAPI.getUserAvatarID(id)]);
+https://github.com/VersatilityWerks/jAlert#quick-use-requires-jalert-functionsjs
+https://github.com/fabien-d/alertify.js/wiki/How-to-Use#usage
+https://github.com/craigmccoy/jquery-charcount#quick-documentation
+https://github.com/afshinm/Json-to-HTML-Table#how-to-use
 ```
 
 Currently available [webSock](https://github.com/Bluscream/BetterDiscord/blob/master/plugins/0_websock.js) functions:

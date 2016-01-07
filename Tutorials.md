@@ -43,4 +43,25 @@ i like to click this to pop out the pane into its own window.
 one of the best features of the electron dev tools for making themes is the element selection tool found here
 ![](http://i.imgur.com/PCnAKnN.png)
 using this you can easily find out the structure of the html you need to style.
-for example if i wanted to make all the chat text orange i would use the tool to
+for example if i wanted to make all the chat text orange i would use the tool to select message text.
+![](http://i.imgur.com/5XmTASq.png)
+i can see that messages are within divs of the `markup` class so something like
+	.markup{
+		color:orange;
+	}
+
+comes to mind. however its important to consider that there may be existing rules from discord or other themes overriding yours. So you should try to be as specific as any rule you want to override or just use the `!important` modifier.
+Matching specificity is easy as you can just copy the selector first rule on what you see.
+![](http://i.imgur.com/SZFNoGJ.png)
+![](http://i.imgur.com/mfo4fud.png)
+so
+	.theme-dark .chat>.content .messages .message-group .comment .markup{
+		color:orange;
+	}
+or 
+	.markup{
+		color:orange !important;
+	}
+looks like this:
+![](http://i.imgur.com/3okqzsf.png)
+

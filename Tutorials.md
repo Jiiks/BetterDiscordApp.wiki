@@ -16,3 +16,31 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 * Utils.js
 
 Tutorial by @Bluscream
+
+# Creating a theme
+##Getting Started
+First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like.
+
+![](http://i.imgur.com/yuzw10X.png)
+
+##Meta tag
+![](http://i.imgur.com/8teLZgf.png)
+But wait you say. It hasnt appeared in the theme menu? Yes this is normal. Before you get started on your css rules you need to add a meta line to your theme that tells BetterDiscord about it.
+By adding the following line
+`//META{"name":"My New Theme","description":"A simple tutorial theme","author":"Mitchell","version":"1.0"}*//` the theme appears in the theme menu. Of course substitute your information in place of this example, remembering to keep the quotations and other markup intact.
+![](http://i.imgur.com/iYVybAk.png)
+
+##Writing the theme
+Now to continue with the tutorial you need to have a reasonable knowledge of how to write css styling rules. If you dont there are some good tutorials http://www.w3schools.com/css/default.asp and https://www.codecademy.com/learn/web
+The desktop discord client on both windows and mac (no native linux so far) is basically just a packaged up version of the Chromium Browser called Electron and it still has development features turned on.
+
+you can press `ctrl+shift+i` to bring up the dev tools.
+![](http://i.imgur.com/BimDCv7.png)
+
+i like to click this to pop out the pane into its own window.
+![](http://i.imgur.com/8zzwa7x.png)
+
+one of the best features of the electron dev tools for making themes is the element selection tool found here
+![](http://i.imgur.com/PCnAKnN.png)
+using this you can easily find out the structure of the html you need to style.
+for example if i wanted to make all the chat text orange i would use the tool to

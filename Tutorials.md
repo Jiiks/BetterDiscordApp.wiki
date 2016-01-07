@@ -27,25 +27,27 @@ First thing to do is to create your theme css file using your editor of choice (
 ![](http://i.imgur.com/8teLZgf.png)
 But wait you say. It hasnt appeared in the theme menu? Yes this is normal. Before you get started on your css rules you need to add a meta line to your theme that tells BetterDiscord about it.
 By adding the following line
-`//META{"name":"My New Theme","description":"A simple tutorial theme","author":"Mitchell","version":"1.0"}*//` the theme appears in the theme menu. Of course substitute your information in place of this example, remembering to keep the quotations and other markup intact.
+`//META{"name":"My_New_Theme","description":"A simple tutorial theme","author":"Mitchell","version":"1.0"}*//` the theme appears in the theme menu. Of course substitute your information in place of this example, remembering to keep the quotations and other markup intact.
+**Do not** use spaces in your name or you will find that you will not be able to disable your theme from the theme menu without restarting
 ![](http://i.imgur.com/iYVybAk.png)
+Make sure to enable your theme.
 
 ##Writing the theme
 Now to continue with the tutorial you need to have a reasonable knowledge of how to write css styling rules. If you dont there are some good tutorials http://www.w3schools.com/css/default.asp and https://www.codecademy.com/learn/web
 The desktop discord client on both windows and mac (no native linux so far) is basically just a packaged up version of the Chromium Browser called Electron and it still has development features turned on.
 
-you can press `ctrl+shift+i` to bring up the dev tools.
+You can press `ctrl+shift+i` to bring up the dev tools.
 ![](http://i.imgur.com/BimDCv7.png)
 
 i like to click this to pop out the pane into its own window.
 ![](http://i.imgur.com/8zzwa7x.png)
 
-one of the best features of the electron dev tools for making themes is the element selection tool found here
-![](http://i.imgur.com/PCnAKnN.png)
-using this you can easily find out the structure of the html you need to style.
+One of the best features of the electron dev tools for making themes is the element selection tool found here
+![](http://i.imgur.com/paQhbXT.png)
+Using this you can easily find out the structure of the html you need to style.
 for example if i wanted to make all the chat text orange i would use the tool to select message text.
 ![](http://i.imgur.com/5XmTASq.png)
-i can see that messages are within divs of the `markup` class so something like
+I can see that messages are within divs of the `markup` class so something like
 	.markup{
 		color:orange;
 	}
@@ -54,7 +56,7 @@ comes to mind. however its important to consider that there may be existing rule
 Matching specificity is easy as you can just copy the selector first rule on what you see.
 ![](http://i.imgur.com/SZFNoGJ.png)
 ![](http://i.imgur.com/mfo4fud.png)
-so
+So
 	.theme-dark .chat>.content .messages .message-group .comment .markup{
 		color:orange;
 	}
@@ -62,6 +64,8 @@ or
 	.markup{
 		color:orange !important;
 	}
-looks like this:
+so typing this into my theme file
+http://i.imgur.com/paQhbXT.png
+and pressing `ctrl+r` which restarts discord will show your changes.
 ![](http://i.imgur.com/3okqzsf.png)
 

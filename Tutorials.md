@@ -54,16 +54,20 @@ I can see that messages are within divs of the `markup` class so something like
 comes to mind. However its important to consider that there may be existing rules from discord or other themes overriding yours. So you should try to be as specific as any rule you want to override or just use the `!important` modifier.
 Matching specificity is easy as you can just copy the selector first rule on what you see. 
 ![](http://i.imgur.com/mfo4fud.png)  
-So
-    .theme-dark .chat>.content .messages .message-group .comment .markup{
-    	color:orange;
-    }
-or 
+So  
+```css
+.theme-dark .chat>.content .messages .message-group .comment .markup{
+	color:orange;
+}
+```  
+or  
+```css
     .markup{
     	color:orange !important;
     }
-so typing this into my theme file
-![](http://i.imgur.com/fkEV7ET.png)  
-and pressing `ctrl+r` which restarts discord will show your changes.
-![](http://i.imgur.com/3okqzsf.png)
+```  
+so typing this into my theme file  
+![](http://i.imgur.com/fkEV7ET.png)     
+and pressing `ctrl+r` which restarts discord will show your changes.  
+![](http://i.imgur.com/3okqzsf.png)  
 

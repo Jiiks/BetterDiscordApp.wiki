@@ -47,21 +47,21 @@ Using this you can easily find out the structure of the html you need to style.
 for example if i wanted to make all the chat text orange i would use the tool to select message text.
 ![](http://i.imgur.com/5XmTASq.png)
 I can see that messages are within divs of the `markup` class so something like
-	.markup{
-		color:orange;
-	}
+    .markup{
+    	color:orange;
+    }
 
 comes to mind. However its important to consider that there may be existing rules from discord or other themes overriding yours. So you should try to be as specific as any rule you want to override or just use the `!important` modifier.
 Matching specificity is easy as you can just copy the selector first rule on what you see. 
 ![](http://i.imgur.com/mfo4fud.png)  
 So
-	.theme-dark .chat>.content .messages .message-group .comment .markup{
-		color:orange;
-	}
+    .theme-dark .chat>.content .messages .message-group .comment .markup{
+    	color:orange;
+    }
 or 
-	.markup{
-		color:orange !important;
-	}
+    .markup{
+    	color:orange !important;
+    }
 so typing this into my theme file
 ![](http://i.imgur.com/fkEV7ET.png)  
 and pressing `ctrl+r` which restarts discord will show your changes.

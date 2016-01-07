@@ -28,7 +28,7 @@ But wait you say. It hasnt appeared in the theme menu? Yes this is normal. Befor
 By adding the following line
 `//META{"name":"My_New_Theme","description":"A simple tutorial theme","author":"Mitchell","version":"1.0"}*//` the theme appears in the theme menu. Of course substitute your information in place of this example, remembering to keep the quotations and other markup intact.
 **Do not** use spaces in your name or you will find that you will not be able to disable your theme from the theme menu without restarting  
-![](http://i.imgur.com/iYVybAk.png)
+![](http://i.imgur.com/iYVybAk.png)  
 Make sure to enable your theme.
 
 ##Writing the theme

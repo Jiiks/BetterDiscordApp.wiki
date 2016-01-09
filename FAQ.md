@@ -24,14 +24,14 @@ It's actually very simple. Just add this code to your Custom CSS
 
 ## I get a JavaScript error on startup!
 Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
-Solution 2: If that doesn't work, download this file (http://bit.ly/1YLoLRk), and put it in `%appdata%\BetterDiscord`
+Solution 2: If that doesn't work, download this file (http://bit.ly/1OTrsf1), and put it in `%appdata%\BetterDiscord`
 
 ## How do I install a theme/plugin
 To install a plugin, download the file, and put it in `%appdata%\BetterDiscord\plugins`                             
 The same goes for themes, but you need to put them in `%appdata%\BetterDiscord\themes`
 
-*If there are any frequently asked questions that I haven't covered let me know!*
-
 ## Where's `%appdata%\BetterDiscord\` on OS X?
 Its equivalent is `~/Library/Preferences/BetterDiscord/`.  
 From Finder do `CMD + Shift + G` and type `~/Library/Preferences/BetterDiscord/`. There should be the `plugin` and `theme` folders if BetterDiscord is installed.
+
+*If there are any frequently asked questions that haven't been covered let me know!*

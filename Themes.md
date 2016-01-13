@@ -2,9 +2,9 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 # Blocky Green
-Removes rounded edges and makes everything green! Download: http://bit.ly/1K4wbDj
+Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)
 
-![Screenshot](http://i.imgur.com/W6jGNkR.png)
+![Screenshot](http://i.imgur.com/T0cJhBO.jpg)
 
 # Clear Blue
 Changes Discord colors to blue and adds a nice flag on the bottom right! Download: http://bit.ly/1Pkb55r
@@ -16,9 +16,9 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 # Rounded Glass
-Adds a metal background and rounds everything with glass! Download: http://bit.ly/1OTreEE
+Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)
 
-![Screenshot](http://i.imgur.com/zXiDI1P.png)
+![Screenshot](http://i.imgur.com/vURde6S.jpg)
 
 # Twitchcord
 Changes Discord's main colors to purple! Download: http://bit.ly/1K4wnCm

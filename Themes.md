@@ -30,6 +30,6 @@ Adds a nostalgic XP bar on top of Discord! Download: http://bit.ly/1SFvQOu
 ![Screenshot](http://i.imgur.com/aEEkXT8.png)
 
 # Dark Matter
-A dark cold and moody theme for all your "easy on the eyes" needs. Download: http://bit.ly/1V9ADGC
+Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1V9ADGC
 
 ![Screenshot](http://i.imgur.com/jEDfdSk.png)

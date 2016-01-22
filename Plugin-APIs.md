@@ -1,6 +1,6 @@
 ##API functions provided by BetterDiscord, BetterAPI and webSock
 This should help you if you want to write a plugin yourself :)
-You should also check out the [testPlugin.js](https://github.com/Bluscream/BetterDiscord/blob/master/plugins/testPlugin.js).
+You should also check out the [testPlugin.js](https://github.com/Bluscream/BetterDiscord-Plugins-and-Themes/blob/master/plugins/testPlugin.plugin.js).
 
 Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/js/bdapi.js) functions:
 ```js

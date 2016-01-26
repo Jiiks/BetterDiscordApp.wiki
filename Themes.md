@@ -2,7 +2,7 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 # Dark Matter
-Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/20jyQCj
+Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1UptGkA
 
 ![Screenshot](http://i.imgur.com/i0H6RcC.png)
 

@@ -4,7 +4,7 @@ If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 # Dark Matter
 Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1UptGkA
 
-![Screenshot](http://i.imgur.com/i0H6RcC.png)
+![Screenshot](http://i.imgur.com/spuXLN1.png)
 
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)

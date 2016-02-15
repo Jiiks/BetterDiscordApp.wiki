@@ -40,3 +40,8 @@ Changes Discord's main colors to purple! Download: http://bit.ly/1K4wnCm
 Adds a nostalgic XP bar on top of Discord! Download: http://bit.ly/1SFvQOu
 
 ![Screenshot](http://i.imgur.com/aEEkXT8.png)
+
+#Minimalistcord
+Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows.
+
+![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png) 

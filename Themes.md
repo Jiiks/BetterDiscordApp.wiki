@@ -23,7 +23,7 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 
 # Nova
-[placeholder_for_description] Download: http://bit.ly/1Lpuq4e
+A relaxing yet efficient theme, made out of vivid colors for your viewing pleasures. Download: http://bit.ly/1Lpuq4e
 
 ![Screenshot](http://oi68.tinypic.com/15r09oy.jpg)
 

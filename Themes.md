@@ -1,10 +1,6 @@
 This page serves a purpose as a list for all known BetterDiscord themes.                                             
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
-# Dark Matter
-Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1UptGkA
-
-![Screenshot](http://i.imgur.com/tOYRUXr.png)
 
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)
@@ -16,10 +12,21 @@ Changes Discord colors to blue and adds a nice flag on the bottom right! Downloa
 
 ![Screenshot](http://i.imgur.com/KCZJ14W.png)
 
+# Dark Matter
+Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1UptGkA
+
+![Screenshot](http://i.imgur.com/tOYRUXr.png)
+
 # Helpful Icons
 Adds useful icons to links! Download: http://bit.ly/1IVG636
 
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
+
+# Nova
+[placeholder_for_description] Download: http://bit.ly/1Lpuq4e
+
+![Screenshot](http://oi68.tinypic.com/15r09oy.jpg)
+
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)
 

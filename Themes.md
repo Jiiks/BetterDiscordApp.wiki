@@ -23,9 +23,9 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 
 # Nova
-A relaxing yet efficient theme, made out of vivid colors for your viewing pleasures. Download: http://bit.ly/1Lpuq4e
+A relaxing theme specifically designed for your viewing pleasures. Download: [v2.16](http://bit.ly/nova-theme-css)
 
-![Screenshot](http://oi68.tinypic.com/15r09oy.jpg)
+![Screenshot](http://oi64.tinypic.com/1075rtt.jpg)
 
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)

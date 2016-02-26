@@ -28,9 +28,9 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 
 # Nova
-A relaxing theme specifically designed for your viewing pleasures. Download: [v2.26](https://github.com/DinosParkour/discord-theme/files/148255/Nova.zip)
+A relaxing theme specifically designed for your viewing pleasures. Download: [v2.26](http://dinosparkour.eu/nova-css)
 
-![Screenshot](http://oi64.tinypic.com/1075rtt.jpg)
+![Screenshot](https://i.imgur.com/b5HOTSx.png)
 
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)

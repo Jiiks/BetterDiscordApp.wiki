@@ -28,7 +28,7 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 
 # Nova
-A relaxing theme specifically designed for your viewing pleasures. Download: [v2.16](https://github.com/DinosParkour/discord-theme/files/133215/Nova.zip)
+A relaxing theme specifically designed for your viewing pleasures. Download: [v2.26](https://github.com/DinosParkour/discord-theme/files/148255/Nova.zip)
 
 ![Screenshot](http://oi64.tinypic.com/1075rtt.jpg)
 

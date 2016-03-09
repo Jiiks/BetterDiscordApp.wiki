@@ -2,10 +2,11 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
-# Dark Mode Rebirth
-A cozy modern dark theme this is how Discord DARK mode should of been. Download: <a href="https://github.com/Chaotiic/Discord-Themes-and-Plugins/blob/master/Themes/Discord%20Rebirth.css">Here</a>
+# Discord Rebirth
+A cozy modern dark theme this is how Discord DARK mode should of been. Download: <a href="https://github.com/Chaotiic/Discord-Themes-and-Plugins/blob/master/Themes/Discord%20Rebirth.css">Here</a><br>
+<a href="http://goo.gl/vcT0Mt">Click Me</a> to give feedback!
 
-![Screenshot](https://gyazo.com/ff91c547ad3594e03b1d6a26dca719e5.gif)
+![Screenshot](https://gyazo.com/42b6a7b1c68863358aa0f97b0b386f74.png)
 
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)

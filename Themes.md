@@ -4,7 +4,8 @@ If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 # Discord Rebirth
 A cozy modern dark theme this is how Discord DARK mode should of been. Download: <a href="https://github.com/Chaotiic/Discord-Themes-and-Plugins/blob/master/Themes/Discord%20Rebirth.css">Here</a><br>
-<a href="http://goo.gl/vcT0Mt">Click Me</a> to give feedback!
+<a href="http://goo.gl/vcT0Mt">Click Me</a> to give feedback!<br>
+For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>
 
 ![Screenshot](https://i.imgur.com/lPdrdDe.png)
 

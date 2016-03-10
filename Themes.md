@@ -6,7 +6,7 @@ If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 A cozy modern dark theme this is how Discord DARK mode should of been. Download: <a href="https://github.com/Chaotiic/Discord-Themes-and-Plugins/blob/master/Themes/Discord%20Rebirth.css">Here</a><br>
 <a href="http://goo.gl/vcT0Mt">Click Me</a> to give feedback!
 
-![Screenshot](https://gyazo.com/42b6a7b1c68863358aa0f97b0b386f74.png)
+![Screenshot](https://i.imgur.com/lPdrdDe.png)
 
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)

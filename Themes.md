@@ -30,7 +30,7 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
 
 # Nova
-A relaxing theme specifically designed for your viewing pleasures. Download: [v2.26](https://github.com/DinosParkour/discord-theme/releases)
+A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
 
 ![Screenshot](https://i.imgur.com/b5HOTSx.png)
 

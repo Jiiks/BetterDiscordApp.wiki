@@ -2,9 +2,15 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
+
+# Discord Reborn
+A cold, dark & winter like theme. Darkened Discord's UI a bit and implemented a nice dark background image. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
+
+![Screenshot](https://a.pomf.cat/swuofs.jpg)
+
 # Discord Rebirth
-A cozy modern dark theme this is how Discord DARK mode should of been. Download: <a href="https://github.com/Chaotiic/Discord-Themes-and-Plugins/blob/master/Themes/Discord%20Rebirth.css">Here</a><br>
-<a href="http://goo.gl/vcT0Mt">Click Me</a> to give feedback!<br>
+A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>
 For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>
 
 ![Screenshot](https://i.imgur.com/lPdrdDe.png)

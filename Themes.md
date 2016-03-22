@@ -4,7 +4,7 @@ If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
 # Discord Reborn
-A cold, dark & winter like theme. Darkened Discord's UI a bit and implemented a nice dark background image. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+A cold, dark & winter like theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
 For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
 
 ![Screenshot](https://a.pomf.cat/swuofs.jpg)

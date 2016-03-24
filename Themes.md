@@ -2,6 +2,19 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
+
+# Discord Reborn
+A cold, dark & winter like theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
+
+![Screenshot](https://a.pomf.cat/swuofs.jpg)
+
+# Discord Rebirth
+A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>
+For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>
+
+![Screenshot](https://i.imgur.com/lPdrdDe.png)
+
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)
 
@@ -26,18 +39,6 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
 
 ![Screenshot](https://i.imgur.com/b5HOTSx.png)
-
-# Discord Reborn
-A cold, dark & winter like theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
-For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
-
-![Screenshot](https://a.pomf.cat/swuofs.jpg)
-
-# Discord Rebirth
-A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>
-For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>
-
-![Screenshot](https://i.imgur.com/lPdrdDe.png)
 
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)

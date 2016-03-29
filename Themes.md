@@ -3,12 +3,6 @@ If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
 
-# Discord Reborn
-Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
-For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
-
-![Screenshot](https://a.pomf.cat/swuofs.jpg)
-
 # Discord Rebirth
 A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>
 For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>
@@ -26,9 +20,9 @@ Changes Discord colors to blue and adds a nice flag on the bottom right! Downloa
 ![Screenshot](http://i.imgur.com/KCZJ14W.png)
 
 # Dark Matter
-Dark cold & moody for all your "easy on the eyes" needs. Download: http://bit.ly/1UptGkA
+A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
 
-![Screenshot](http://i.imgur.com/tOYRUXr.png)
+![Screenshot](http://puu.sh/nYwPL/c9649ee089.jpg)
 
 # Helpful Icons
 Adds useful icons to links! Download: http://bit.ly/1IVG636
@@ -39,6 +33,12 @@ Adds useful icons to links! Download: http://bit.ly/1IVG636
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
 
 ![Screenshot](https://i.imgur.com/b5HOTSx.png)
+
+# Discord Reborn
+Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
+
+![Screenshot](https://a.pomf.cat/swuofs.jpg)
 
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)

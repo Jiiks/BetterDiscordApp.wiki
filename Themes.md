@@ -2,6 +2,11 @@ This page serves a purpose as a list for all known BetterDiscord themes.
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
 
+# Discord Reborn
+Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+ For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
+
+![Screenshot](https://a.pomf.cat/swuofs.jpg)
 
 # Discord Rebirth
 A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>

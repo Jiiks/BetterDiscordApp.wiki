@@ -23,6 +23,16 @@ For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/
 
 ![Screenshot](https://i.imgur.com/lPdrdDe.png)
 
+#Minimalistcord
+Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows.
+
+![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png)
+
+#ModernTheme 
+A Simple modern theme with a few animations.Download: [GithubPage](https://github.com/Clutch3547/Discord-Modern-Theme)
+
+![Screenshot](https://cloud.githubusercontent.com/assets/16980963/12973771/84417d04-d074-11e5-890b-7edabb884659.png)
+
 # Blocky Green
 Removes rounded edges and makes everything green! Download: [Github](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Blocky%20Green.css)
 
@@ -51,12 +61,3 @@ Changes Discord's main colors to purple! Download: http://bit.ly/1K4wnCm
 Adds a nostalgic XP bar on top of Discord! Download: http://bit.ly/1SFvQOu
 
 ![Screenshot](http://i.imgur.com/aEEkXT8.png)
-
-#Minimalistcord
-Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows.
-
-![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png)
-
-#ModernTheme 
-A Simple modern theme with a few animations.Download: [GithubPage](https://github.com/Clutch3547/Discord-Modern-Theme)
-![Screenshot](https://cloud.githubusercontent.com/assets/16980963/12973771/84417d04-d074-11e5-890b-7edabb884659.png)

@@ -1,6 +1,15 @@
 This page serves a purpose as a list for all known BetterDiscord themes.                                             
 If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
 
+# Nova
+A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
+
+![Screenshot](https://i.imgur.com/b5HOTSx.png)
+
+# Dark Matter
+A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
+
+![Screenshot](http://puu.sh/nYwPL/c9649ee089.jpg)
 
 # Discord Reborn
 Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
@@ -24,26 +33,10 @@ Changes Discord colors to blue and adds a nice flag on the bottom right! Downloa
 
 ![Screenshot](http://i.imgur.com/KCZJ14W.png)
 
-# Dark Matter
-A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
-
-![Screenshot](http://puu.sh/nYwPL/c9649ee089.jpg)
-
 # Helpful Icons
 Adds useful icons to links! Download: http://bit.ly/1IVG636
 
 ![Screenshot](http://i.imgur.com/QRq73D3.png)
-
-# Nova
-A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
-
-![Screenshot](https://i.imgur.com/b5HOTSx.png)
-
-# Discord Reborn
-Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
-For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
-
-![Screenshot](https://a.pomf.cat/swuofs.jpg)
 
 # Rounded Glass
 Adds a sky background and rounds everything with glass! Download: [Latest](https://raw.githubusercontent.com/megamit/BetterDiscord-PluginsandThemes/master/themes/Rounded%20Glass.css)

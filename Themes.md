@@ -53,10 +53,10 @@ Adds a nostalgic XP bar on top of Discord! Download: http://bit.ly/1SFvQOu
 ![Screenshot](http://i.imgur.com/aEEkXT8.png)
 
 #Minimalistcord
-Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows.
+Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows. Download: [Github](https://github.com/Aiden3043/Minimalistcord)
 
 ![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png)
 
 #ModernTheme 
-A Simple modern theme with a few animations.Download: [GithubPage](https://github.com/Clutch3547/Discord-Modern-Theme)
+A Simple modern theme with a few animations. Download: [Github](https://github.com/Clutch3547/Discord-Modern-Theme)
 ![Screenshot](https://cloud.githubusercontent.com/assets/16980963/12973771/84417d04-d074-11e5-890b-7edabb884659.png)

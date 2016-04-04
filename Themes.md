@@ -1,5 +1,5 @@
 This page serves a purpose as a list for all known BetterDiscord themes.                                             
-If you want yours in here just PM me in Discord or GitHub! (I am DoNotSpamPls)
+If you want yours in here just edit the page yourself and add it!
 
 # Nova
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)

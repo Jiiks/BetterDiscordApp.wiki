@@ -12,7 +12,9 @@ If there is an error you get that is not listed here, try to put a new issue her
 * ♂NOVALUE
 
 ### Theme Contributors
-* 
+* CosmicSalad
+* Omniscien.t (Chaotiic)
+* Dinos
 
 ### Plugin Contributors
 * 

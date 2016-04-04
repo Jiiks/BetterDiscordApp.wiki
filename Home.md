@@ -4,5 +4,15 @@ This wiki tries to provide help with installation, fixing errors and doing cool 
 
 If there is an error you get that is not listed here, try to put a new issue here or try searching for help in the BetterDiscord Discord channel here http://discord.gg/0Tmfo5ZbORCRqbAd
 
-### Contributors
-* Whoever wants to contribute
+### BetterDiscord Contributors
+* DONOTGOGENTLY
+* EHSANKIA
+* PENDO324
+* SOULWEAVER
+* ♂NOVALUE
+
+### Theme Contributors
+* 
+
+### Plugin Contributors
+* 

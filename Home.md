@@ -18,6 +18,7 @@ If there is an error you get that is not listed here, try to put a new issue her
 * Jiiks
 
 ### BetterDiscord Contributors
+* Pohky
 * DoNotGoGently
 * EhsanKia
 * pendo324

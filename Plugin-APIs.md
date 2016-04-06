@@ -5,8 +5,6 @@ Take a look at the [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafc
 
 Checkout some of the plugins from the official [BetterDiscord Repository](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins).
 
-If you're interested in highly random and experimental plugins, checkout [BlueScreams Repository](https://github.com/Bluscream/BetterDiscord-Plugins-and-Themes/tree/master/plugins)
-
 Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/js/bdapi.js) functions:
 ```js
 //Join a server with invite code

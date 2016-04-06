@@ -1,3 +1,5 @@
+IMPORTANT: Name your plugins `*.plugin.js` this will be enforced in the plugin loader soon.
+
 ##Building a plugin
 Take a look at the [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafcd08956) for a template
 
@@ -7,16 +9,25 @@ If you're interested in highly random and experimental plugins, checkout [BlueSc
 
 Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/js/bdapi.js) functions:
 ```js
+//Join a server with invite code
 BdApi.joinServer("code");
+//Inject css to `head` element with identifier, don't forget to remove it on stop
 BdApi.injectCSS("id", "css");
+//Clear your css
 BdApi.clearCSS("id");
+//Interact with other plugins
 BdApi.getPlugin("name");
+//Currently pointless since the ipc doesn't have any backend returns
 BdApi.getIpc();
+//Get the BetterDiscord core module
 BdApi.getCore();
+//Attempts to return username by userid
 BdApi.getUserIdByName("name");
+//Attempts to return userid by username
 BdApi.getUserNameById("id");
 //BdApi.setPlaying("game"); Disabled for now
 //BdApi.setStatus("status"); Disabled for now
+//Displays a simple alert box, will be moved to BdApi.alert("title", "content") soon
 Core.prototype.alert("title", "text")
 ```
 

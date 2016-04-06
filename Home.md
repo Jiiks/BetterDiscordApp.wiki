@@ -14,10 +14,10 @@ If there is an error you get that is not listed here, try to put a new issue her
 
 [BetterDiscord Channel](http://discord.gg/0Tmfo5ZbORCRqbAd)
 
-###Core Maintainers
+### Core Maintainers
 * Jiiks
 
-### BetterDiscord Contributors
+### Contributors
 * Pohky
 * DoNotGoGently
 * EhsanKia

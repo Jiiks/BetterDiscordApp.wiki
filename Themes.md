@@ -15,7 +15,7 @@ A relaxing theme specifically designed for your viewing pleasures. Download: [la
 # Dark Matter
 A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
 
-![Screenshot](http://puu.sh/nYwPL/c9649ee089.jpg)
+![Screenshot](https://raw.githubusercontent.com/cosmicsalad/Discord-Themes-and-Plugins/master/dm-ss.jpg)
 
 # Discord Reborn
 Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>

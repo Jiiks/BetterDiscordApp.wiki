@@ -1,6 +1,6 @@
 BetterDiscord has built in support for emotes from Twitch and Betterttv.
 
-Special to BD is are Emote modifiers which allow you to easily animate emotes.
+Special to BD are Emote modifiers which allow you to easily animate emotes.
 
 ####Emote Modifiers:
 

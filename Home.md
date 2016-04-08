@@ -19,7 +19,7 @@ If there is an error you get that is not listed here, try to put a new issue her
 
 ### Contributors
 * Pohky
-* DoNotGoGently
+* ~~DoNotGoGently~~ DoNotSpamPls (fix if DNGG is a real person)
 * EhsanKia
 * pendo324
 * SoulWeaver

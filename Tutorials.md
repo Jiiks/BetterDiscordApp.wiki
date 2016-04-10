@@ -1,5 +1,4 @@
-This is a list of tutorials for BetterDiscord!                                                                       
-To add yours, PM me here or in Discord! (I am DoNotSpamPls)
+
 
 # Remove unnecessary files
 

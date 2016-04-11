@@ -18,7 +18,7 @@ A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
 ![Screenshot](https://raw.githubusercontent.com/cosmicsalad/Discord-Themes-and-Plugins/master/dm-ss.jpg)
 
 # Discord Reborn
-Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Reborn.css)<br>
+Think of it as Discord Rebirth and Dark Matter being smushed together into one beautiful theme. Download: [Github](https://raw.githubusercontent.com/Chaotiic/Discord-Themes/master/Themes/Discord%20Reborn.css)<br>
  For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/discord-reborn">Click Me!</a>
 
 ![Screenshot](https://a.pomf.cat/swuofs.jpg)

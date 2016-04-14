@@ -66,3 +66,10 @@ Material design is brought to Discord. Boring grays are exchanged for a darker b
 #ModernTheme 
 A Simple modern theme with a few animations. Download: [Github](https://github.com/Clutch3547/Discord-Modern-Theme)
 ![Screenshot](https://cloud.githubusercontent.com/assets/16980963/12973771/84417d04-d074-11e5-890b-7edabb884659.png)
+
+#4chan
+The best theme for funposting. Also removes the emoji button, and lets you greentext. Download and install: [Github](https://github.com/Zyst/discord-4chan-theme)
+
+![4chan theme screenshot](https://camo.githubusercontent.com/cb4b4e4fe9ad7aee114082754bad68db2b74083d/687474703a2f2f7075752e73682f6f68744c4d2f326162613936353933652e706e67)
+
+![greentext](https://camo.githubusercontent.com/0e5f982ba933b2f47253c759eb426d6e980734d2/687474703a2f2f7075752e73682f6f687474752f383366326363636534302e706e67)

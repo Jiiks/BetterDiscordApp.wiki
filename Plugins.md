@@ -26,7 +26,7 @@ Set any colour as role colour.
 ## [Media Support](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/mediaSupport.plugin.js)
 Add support for html5 media.
 
-## [Server/Channel Sorter](https://github.com/cosmicsalad/Discord-Themes-and-Plugins/blob/master/plugins/Sorter.js)
+## [Server/Channel Sorter](https://github.com/cosmicsalad/Discord-Themes-and-Plugins/blob/master/plugins/sorter.plugin.js)
 Drag and Drop to reorder the list of servers and channels.
 
 ## [Typing Sounds](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/typingsound.plugin.js)

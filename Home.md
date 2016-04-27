@@ -8,7 +8,7 @@ This wiki tries to provide help with installation, fixing errors and doing cool 
 
 **Do not come to the BetterDiscord channel for support until you've read the [FAQ](https://github.com/Jiiks/BetterDiscordApp/wiki/FAQ).**
 
-**Do** come to the BetterDiscord channel if you'd like to help out or talk to cool people in the only place that has animated the Dank Meme.
+**Do** come to the BetterDiscord channel if you'd like to help out or talk to cool people in the only place that has animated emotes.
 
 Remember this is a community project, if you find an issue with BetterDiscord, try to help yourself before getting help from others. If you're a developer, we always appreciate a good pull request.
 

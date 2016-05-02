@@ -7,7 +7,7 @@ To download a BD plugin, simply select a plugin below, on that page right click 
 
 To Install a BD plugin, move your downloaded plugin file to your BetterDiscord directory.
 - `Windows`: %appdata%\Roaming\BetterDiscord\plugins
-- `Mac`: ~/Library/Preferences/plugins
+- `Mac`: ~/Library/Preferences/BetterDiscord/plugins
 
 **Fully restart Discord**
 

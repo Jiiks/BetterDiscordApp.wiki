@@ -2,7 +2,7 @@
 
 This wiki tries to provide help with installation, fixing errors and doing cool stuff with BetterDiscord.
 
-###**Do not got to the official Discord channels for support on BetterDiscord features.**
+###**Do not go to the official Discord channels for support on BetterDiscord features.**
 
 ###**Do not come to the BetterDiscord channel for support on 3rd party plugins.**
 

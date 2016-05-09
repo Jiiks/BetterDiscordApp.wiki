@@ -20,7 +20,8 @@ Find "BetterDiscord", checkmark plugins under the "Plugins" tab to Enable/Disabl
 ## [Autoplay GIFS](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/AutoPlayGifs.plugin.js)
 Automatically play gifs without having to hover.
 
-## [Custom Emotes](https://github.com/Natsulus/Custom-Emotes/blob/gh-pages/plugin/CustomEmotes.plugin.js)
+## [Custom Emotes](https://github.com/Natsulus/Custom-Emotes/blob/gh-pages/plugin/CustomEmotes.plugin.js) 
+[3rd Party Plugin](https://github.com/Natsulus/Custom-Emotes)
 (Contact original author for support) Allows for .json lists of custom emotes.
 
 ## [Custom role colour](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/customRoleColour.plugin.js)

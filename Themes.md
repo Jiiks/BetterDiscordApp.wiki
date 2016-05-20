@@ -10,7 +10,7 @@ To add a theme/style you can either, edit the css for a few lines of css code or
 # Nova
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)
 
-![Screenshot](https://i.imgur.com/jPpOk3o.png)
+![Screenshot](https://i.imgur.com/uEeYrJ1.png)
 
 # Dark Matter
 A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA

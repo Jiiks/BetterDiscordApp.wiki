@@ -74,4 +74,4 @@ The best theme for funposting. Also removes the emoji button, and lets you green
 
 # Witcher 3
 A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6)
-![Screenshot](http://i.imgur.com/C9csDSv.jpg)
+![Screenshot](http://i.imgur.com/g8uPAYk.jpg)

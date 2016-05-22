@@ -78,4 +78,4 @@ A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6)
 
 #Overwatch: Cute But Deadly(Tracer)
 A theme to celebrate the launch of Overwatch! Download: [Github](https://github.com/omgAyane/Overwatch-Cute-But-Deadly-Tracer-/archive/v1.0.zip)
-![Screenshot] (http://i.imgur.com/ncJBdRh.jpg)
+![Screenshot] (http://i.imgur.com/020UTCl.jpg)

@@ -15,6 +15,11 @@ Answer: Since BetterDiscord doesn't have an uninstall button like most programs,
 - %localappdata%\Discord\app-x.x.xxx\resources\node_modules\BetterDiscord
 - %localappdata%\Discord\app-x.x.xxx\resources\app
 
+Or just reinstall Discord.
+
+## Theme won't deactivate
+Open the JS console with 'Ctrl+Shift+I', go to the 'Console' tab, and paste ```bdthemes = {};```, press enter. Restart Discord with Ctrl+R.
+
 ## I get a JavaScript error on startup!
 Solution 1: Delete all the files in `%appdata%\BetterDiscord`                                                       
 Solution 2: If that doesn't work, download this file (http://bit.ly/1OTrsf1), and put it in `%appdata%\BetterDiscord`

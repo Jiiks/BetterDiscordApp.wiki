@@ -74,7 +74,7 @@ The best theme for funposting. Also removes the emoji button, and lets you green
 
 # Witcher 3
 A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6)
-![Screenshot](http://i.imgur.com/g8uPAYk.jpg)
+![Screenshot](http://i.imgur.com/hYUpwu8.jpg)
 
 #Overwatch: Cute But Deadly(Tracer)
 A theme to celebrate the launch of Overwatch! Download: [Github](https://github.com/omgAyane/Overwatch-Cute-But-Deadly-Tracer-/archive/v1.0.zip)

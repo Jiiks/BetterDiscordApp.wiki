@@ -16,6 +16,7 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 
 
 # Creating a theme
+Check out a theme template https://gist.github.com/Jiiks/7b51de08cb8118682df8
 ##Getting Started
 First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like. Requires this file extension to work! <b>.theme.css</b> 
 ![](http://i.imgur.com/yuzw10X.png)

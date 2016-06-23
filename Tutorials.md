@@ -14,11 +14,10 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 * config.json
 * Utils.js
 
-Tutorial by @Bluscream
 
 # Creating a theme
 ##Getting Started
-First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like.  
+First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like. Requires this file extension to work! <b>.theme.css</b> 
 ![](http://i.imgur.com/yuzw10X.png)
 
 ##Meta tag

@@ -81,5 +81,5 @@ A theme to celebrate the launch of Overwatch! Download: [Github](https://github.
 ![Screenshot] (http://i.imgur.com/020UTCl.jpg)
 
 #Kantai Collection
-Theme featuring some Characters from Kantai Collection. Download: [Googledrive](https://drive.google.com/open?id=0B5diCbCNNUgFRGs0SU1tdk9GRTA)
+Theme featuring some Characters from Kantai Collection. Download: [Googledrive](https://drive.google.com/folderview?id=0B5diCbCNNUgFX245UnJDVGRoZjA&usp=sharing)
 ![Screenshot](http://i.imgur.com/B9EM7fp.png)

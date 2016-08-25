@@ -25,7 +25,7 @@ Automatically play gifs without having to hover.
 (Contact original author for support) Allows for .json lists of custom emotes.
 
 ## [Custom role colour](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/customRoleColour.plugin.js)
-Set any colour as role colour.
+Set any colour as role colour. (not needed anymore, in normal Discord)
 
 ## [Media Support](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins/mediaSupport.plugin.js)
 Add support for html5 media.

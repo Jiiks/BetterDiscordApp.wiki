@@ -72,6 +72,12 @@ The best theme for funposting. Also removes the emoji button, and lets you green
 
 ![4chan theme screenshot](https://camo.githubusercontent.com/81b554ad7a9f7a02b574dc97c7c9180716cc3b60/687474703a2f2f7075752e73682f6f57304d422f393263623633633137382e706e67)
 
+#4chan - Tomorrow
+A Dark Mode addon to Zyst's 4chan theme. Requires the original theme to work properly. A little hackneyed, so _everything_ may not be tip top perfect. Download: [Direct](https://dl.dropboxusercontent.com/u/69131563/Tomorrow.theme.css)
+
+![Tomorrow theme screenshot]
+(http://i.imgur.com/40pKClr.png)
+
 # Witcher 3
 A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6) screenshot album [link](http://imgur.com/a/Y5cg2)
 ![Screenshot](http://bit.ly/21gUuXE)

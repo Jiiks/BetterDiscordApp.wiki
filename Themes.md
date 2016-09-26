@@ -89,3 +89,7 @@ A theme to celebrate the launch of Overwatch! Download: [Github](https://github.
 #Kantai Collection
 Theme featuring some Characters from Kantai Collection. Download: [Googledrive](https://drive.google.com/folderview?id=0B5diCbCNNUgFX245UnJDVGRoZjA&usp=sharing)
 ![Screenshot](http://i.imgur.com/B9EM7fp.png)
+
+#Slick-White
+A simple theme using very few color may be an amateur; but, is looking to improve please download and leave reviews contact me on discord @YurgBurg#6184 hope you enjoy! Download [Github](https://yurgburg.github.io/Slick-White/)
+![Screenshot](https://gyazo.com/5128879188c16284d22b7e4e254f157c)

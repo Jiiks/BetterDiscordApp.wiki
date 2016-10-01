@@ -92,4 +92,4 @@ Theme featuring some Characters from Kantai Collection. Download: [Googledrive](
 
 #Slick-White
 A simple theme using very few color may be an amateur; but, is looking to improve please download and leave reviews contact me on discord @YurgBurg#6184 hope you enjoy! Download [Github](https://yurgburg.github.io/Slick-White/)
-![Screenshot](http://i.imgur.com/tWaW4cO.png)
+![Screenshot](http://i.imgur.com/NwCGAgm.png)

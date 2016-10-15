@@ -13,7 +13,7 @@ A relaxing theme specifically designed for your viewing pleasures. Download: [la
 ![Screenshot](https://i.imgur.com/uEeYrJ1.png)
 
 # Dark Matter
-A cold, dark and frosty theme. Download: http://bit.ly/1UptGkA
+A cold, dark and frosty theme. Download: https://betterdiscord.net/ghdl?id=327
 
 ![Screenshot](https://raw.githubusercontent.com/cosmicsalad/Discord-Themes-and-Plugins/master/dm-ss.jpg)
 

@@ -1,1 +1,0 @@
-Lorem Ipsum Delor Sit Amet.

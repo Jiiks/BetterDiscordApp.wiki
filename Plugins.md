@@ -1,7 +1,7 @@
 This page serves as a resource for known working BetterDiscord plugins.
 
-#Install
-BetterDiscord plugins require [BetterDiscord to be installed](https://github.com/Jiiks/BetterDiscordApp#windows-universal-installer).
+# Install
+BetterDiscord plugins require BetterDiscord to be installed. (https://github.com/Jiiks/BetterDiscordApp#windows-universal-installer).
 
 To download a BD plugin, simply select a plugin below, on that page right click 'Raw' at the top right and select 'Save Link As'. 
 

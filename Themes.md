@@ -50,15 +50,15 @@ Adds a sky background and rounds everything with glass! Download: [Latest](https
 ![Screenshot](http://i.imgur.com/vURde6S.jpg)		
 		
 # Twitchcord		
-Changes Discord's main colors to purple! Download: http://bit.ly/1K4wnCm		
-		
+Changes Discord's main colors to purple! Download: http://bit.ly/1K4wnCm				
 *No screenshot*		
+
 # Discord XP		
 Adds a nostalgic XP bar on top of Discord! Download: http://bit.ly/1SFvQOu		
 		
 ![Screenshot](http://i.imgur.com/aEEkXT8.png)		
 		
-#Minimalistcord		
+# Minimalistcord		
 Material design is brought to Discord. Boring grays are exchanged for a darker bluish color, and everything flows. Download: [Github](https://github.com/Aiden3043/Minimalistcord)		
 		
 ![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png)		
@@ -75,8 +75,7 @@ The best theme for funposting. Also removes the emoji button, and lets you green
 # 4chan - Tomorrow		
 A Dark Mode addon to Zyst's 4chan theme. Requires the original theme to work properly. A little hackneyed, so _everything_ may not be tip top perfect. Download: [Direct](https://dl.dropboxusercontent.com/u/69131563/Tomorrow.theme.css)		
 		
-![Tomorrow theme screenshot]		
-(http://i.imgur.com/40pKClr.png)		
+![Tomorrow theme screenshot](http://i.imgur.com/40pKClr.png)		
 		
 # Witcher 3		
 A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6) screenshot album [link](http://imgur.com/a/Y5cg2)		

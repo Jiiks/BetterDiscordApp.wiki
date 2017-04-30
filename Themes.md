@@ -95,5 +95,5 @@ A simple theme using very few color may be an amateur; but, is looking to improv
 
 # Compact 2017
 This theme aims to be as compact as possible by removing empty spaces and resizing every panel and text. Enjoy.
-Download: [Dropbox](https://www.dropbox.com/s/3jfjubnmaykezsp/Compact2017.theme.css)
+Download: [Dropbox](https://www.dropbox.com/s/3jfjubnmaykezsp/Compact2017.theme.css?dl=1)
 ![Screenshot](https://cdn.discordapp.com/attachments/216279942759972864/308336167651377163/fresh.png)

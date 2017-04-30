@@ -63,16 +63,16 @@ Material design is brought to Discord. Boring grays are exchanged for a darker b
 		
 ![Screenshot](https://i.gyazo.com/3f9f8132e6d4115135feab052d4a7858.png)		
 		
-#ModernTheme 		
+# ModernTheme 		
 A Simple modern theme with a few animations. Download: [Github](https://github.com/Clutch3547/Discord-Modern-Theme)		
 ![Screenshot](https://cloud.githubusercontent.com/assets/16980963/12973771/84417d04-d074-11e5-890b-7edabb884659.png)		
 		
-#4chan		
+# 4chan		
 The best theme for funposting. Also removes the emoji button, and lets you greentext. Download and install: [Github](https://github.com/Zyst/discord-4chan-theme)		
 		
 ![4chan theme screenshot](https://camo.githubusercontent.com/81b554ad7a9f7a02b574dc97c7c9180716cc3b60/687474703a2f2f7075752e73682f6f57304d422f393263623633633137382e706e67)		
 		
-#4chan - Tomorrow		
+# 4chan - Tomorrow		
 A Dark Mode addon to Zyst's 4chan theme. Requires the original theme to work properly. A little hackneyed, so _everything_ may not be tip top perfect. Download: [Direct](https://dl.dropboxusercontent.com/u/69131563/Tomorrow.theme.css)		
 		
 ![Tomorrow theme screenshot]		
@@ -82,14 +82,19 @@ A Dark Mode addon to Zyst's 4chan theme. Requires the original theme to work pro
 A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6) screenshot album [link](http://imgur.com/a/Y5cg2)		
 ![Screenshot](http://bit.ly/21gUuXE)		
 		
-#Overwatch: Cute But Deadly(Tracer)		
+# Overwatch: Cute But Deadly(Tracer)		
 A theme to celebrate the launch of Overwatch! Download: [Github](https://github.com/omgAyane/Overwatch-Cute-But-Deadly-Tracer-/releases)		
 ![Screenshot] (http://i.imgur.com/020UTCl.jpg)		
 		
-#Kantai Collection		
+# Kantai Collection		
 Theme featuring some Characters from Kantai Collection. Download: [Googledrive](https://drive.google.com/folderview?id=0B5diCbCNNUgFX245UnJDVGRoZjA&usp=sharing)		
 ![Screenshot](http://i.imgur.com/B9EM7fp.png)		
 		
-#Slick-White		
+# Slick-White		
 A simple theme using very few color may be an amateur; but, is looking to improve please download and leave reviews contact me on discord @YurgBurg#6184 hope you enjoy! Download [Github](https://yurgburg.github.io/Slick-White/)		
 ![Screenshot](http://i.imgur.com/p2lTZAy.png)
+
+# Compact 2017
+This theme aims to be as compact as possible by removing empty spaces and resizing every panel and text. Enjoy.
+Download: [Dropbox](https://www.dropbox.com/s/3jfjubnmaykezsp/Compact2017.theme.css)
+![Screenshot](https://cdn.discordapp.com/attachments/293033090400649218/308331565283540992/new.png)

@@ -19,9 +19,9 @@ BdApi.getPlugin("name");
 BdApi.getIpc();
 //Get the BetterDiscord core module
 BdApi.getCore();
-//Attempts to return username by userid
-BdApi.getUserIdByName("name");
 //Attempts to return userid by username
+BdApi.getUserIdByName("name");
+//Attempts to return username by userid
 BdApi.getUserNameById("id");
 //BdApi.setPlaying("game"); Disabled for now
 //BdApi.setStatus("status"); Disabled for now

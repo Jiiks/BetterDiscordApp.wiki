@@ -22,7 +22,7 @@ For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125848/
 ![Screenshot](https://a.pomf.cat/swuofs.jpg)		
 		
 # Discord Rebirth		
-A cozy modern dark theme this is how Discord DARK mode should of been. Download: [Github]
+A cozy modern dark theme this is how Discord DARK mode should have been. Download: [Github]
 (https://raw.githubusercontent.com/Chaotiic/Discord-Themes-and-Plugins/master/Themes/Discord%20Rebirth.css)<br>		
 For <b>WEB</b> version of Discord <a href="https://userstyles.org/styles/125412/discord-rebirth">Click Me!</a>		
 		

@@ -97,3 +97,8 @@ A simple theme using very few color may be an amateur; but, is looking to improv
 This theme aims to be as compact as possible by removing empty spaces and resizing every panel and text. Enjoy.
 Download: [Dropbox](https://www.dropbox.com/s/3jfjubnmaykezsp/Compact2017.theme.css?dl=1)
 ![Screenshot](https://cdn.discordapp.com/attachments/216279942759972864/308545327693037569/superfresh.png)
+
+# Purple
+A (initially) purple Material-esq theme.
+Download: [Github](https://github.com/hikyle/purple)
+![Screenshot](https://i.imgur.com/uSbkrQf.png)

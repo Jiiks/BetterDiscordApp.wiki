@@ -102,3 +102,8 @@ Download: [Dropbox](https://www.dropbox.com/s/3jfjubnmaykezsp/Compact2017.theme.
 A (initially) purple Material-esq theme.
 Download: [Github](https://github.com/hikyle/purple)
 ![Screenshot](https://i.imgur.com/uSbkrQf.png)
+
+# NotAnotherAnimeTheme
+A simple and subtle anime theme.
+Download: [GitHub](https://github.com/WhatDaPuck/NotAnotherAnimeTheme)
+![Screenshot](https://i.imgur.com/ZtL84Ci.png)

@@ -18,6 +18,8 @@ PunchTrees:spin
 
 ### Multi-emote Combiners
 
+:tl, :tr, :bl and :br stand for *top left*, *top right*, *bottom left* and *bottom right* respectively.
+
 ```
 VDoit1:tl VDoit2:tr 
 VDoit3:bl VDoit4:br

@@ -57,7 +57,7 @@ Throttling is the same as chromium, functions like setInterval and setTimeout wi
 
 #### Add namespaces to your events.
 When creating selectors like $(document).on('dblclick'), instead use a namespace such as
-$(document).on('dblclick.dce') in order to easily unload the event with $(document).off("dblclick.dce")
+$(document).on('dblclick.myplugin') in order to easily unload the event with $(document).off("dblclick.myplugin")
 without unloading all dblclick events.
 
 

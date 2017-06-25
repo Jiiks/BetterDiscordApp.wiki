@@ -1,4 +1,4 @@
-IMPORTANT: Name your plugins `*.plugin.js` this will be enforced in the plugin loader soon.
+IMPORTANT: Name your plugins `*.plugin.js` or they won't load.
 
 ## Building a plugin
 Take a look at the [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafcd08956) for a template

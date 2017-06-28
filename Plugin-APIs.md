@@ -29,9 +29,9 @@ BdApi.getUserNameById("id");
 Core.prototype.alert("title", "text")
 
 //Save some information to disk (as JSON)
-bdStorage.set(pluginName, key, value);
+bdPluginStorage.set(pluginName, key, value);
 //Get the stored information
-bdStorage.get(pluginName, key);
+bdPluginStorage.get(pluginName, key);
 ```
 
 ## Details

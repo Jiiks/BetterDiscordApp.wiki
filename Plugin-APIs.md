@@ -5,7 +5,7 @@ Take a look at the [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafc
 
 Checkout some of the plugins from the official [BetterDiscord Repository](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins).
 
-Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/js/bdapi.js) functions:
+Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/dev/js/12api.js) functions:
 ```js
 //Join a server with invite code
 BdApi.joinServer("code");
@@ -27,6 +27,11 @@ BdApi.getUserNameById("id");
 //BdApi.setStatus("status"); Disabled for now
 //Displays a simple alert box, will be moved to BdApi.alert("title", "content") soon
 Core.prototype.alert("title", "text")
+
+//Save some information to disk (as JSON)
+bdStorage.set(pluginName, key, value);
+//Get the stored information
+bdStorage.get(pluginName, key);
 ```
 
 ## Details

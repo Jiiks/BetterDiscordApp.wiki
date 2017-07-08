@@ -105,7 +105,7 @@ Download: [GitHub](https://github.com/WhatDaPuck/NotAnotherAnimeTheme)
 Mostly just a recolor based on Slack's aubergine/maroon style, requires dark mode being enabled.  
 
 **Downloads**  
-* [GitHub](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/maroon.theme.css)  
+* [GitHub](https://github.com/phit/discord-maroon-theme/releases/download/1.0/maroon.theme.css)  
 * [Userstyles](https://userstyles.org/styles/140099/discord-dark-maroon)  
 
 ![Screenshot](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/img/screen1.png)

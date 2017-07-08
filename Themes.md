@@ -100,3 +100,12 @@ Download: [Github](https://github.com/hikyle/purple)
 A simple and subtle anime theme.
 Download: [GitHub](https://github.com/WhatDaPuck/NotAnotherAnimeTheme)
 ![Screenshot](https://i.imgur.com/ZtL84Ci.png)
+
+# Dark Maroon
+Mostly just a recolor based on Slack's aubergine/maroon style, requires dark mode being enabled.  
+
+**Downloads**  
+* [GitHub](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/maroon.theme.css)  
+* [Userstyles](https://userstyles.org/styles/140099/discord-dark-maroon)  
+
+![Screenshot](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/img/screen1.png)

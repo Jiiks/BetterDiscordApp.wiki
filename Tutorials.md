@@ -1,5 +1,27 @@
 
 
+# Linux Installation
+
+Prerequisites:
+- NPM
+ `sudo apt install npm`
+- Electron
+http://electron.atom.io/releases/
+
+Installation:
+ 
+1. Clone the repository 
+`git clone https://github.com/Jiiks/BetterDiscordApp.git`
+2. Build the installer
+`cd BetterDiscordApp/Installers/Electron && npm install`
+3. Open the installer
+`sudo ./node_modules/.bin/electron ./src`
+4. Click abort in the installer when the installation is finished, it is a placeholder.
+
+Post Installation:
+
+- Rename Utils.js to utils.js in the BetterDiscord installation directory
+
 # Remove unnecessary files
 
 If you installed manually you may end up having way more files in your Discord folder then you need.

@@ -7,7 +7,7 @@ Prerequisites:
  `sudo apt install npm`
 - Electron
 http://electron.atom.io/releases/
--NodeJS Legacy
+- NodeJS Legacy
 `sudo apt install nodejs-legacy`
 
 Installation:

@@ -110,8 +110,3 @@ Mostly just a recolor based on Slack's aubergine/maroon style, requires dark mod
 
 ![Screenshot](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/img/screen1.png)
 
-# Must be a Hacker
-Black/Green Console Theme
-Download: [GitHub](https://github.com/RickWhitefreeze/discord-theme-mbah)
-
-![Screenshot](https://user-images.githubusercontent.com/5513760/29015114-82854d5e-7b01-11e7-9532-b8c30fc56ae2.png)

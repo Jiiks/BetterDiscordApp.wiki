@@ -109,3 +109,9 @@ Mostly just a recolor based on Slack's aubergine/maroon style, requires dark mod
 
 ![Screenshot](https://raw.githubusercontent.com/phit/discord-maroon-theme/master/img/screen1.png)
 
+# Nihilism
+A dark, compact discord theme. Designed for use with Discord's dark theme.
+
+[Source](https://github.com/ObserverOfTime/Discord-Nihilism-Theme) & [Downloads](https://github.com/ObserverOfTime/Discord-Nihilism-Theme/blob/master/README.md#how-to-install)
+
+![Screenshot](https://raw.githubusercontent.com/ObserverOfTime/Discord-Nihilism-Theme/master/images/windows-screen.png)

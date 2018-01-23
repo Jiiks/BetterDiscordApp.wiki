@@ -18,6 +18,6 @@ If you are using Windows (XP-10) you can use this brand new uninstaller file to 
 To use it
 * Run the file
 * Give it Admin permissions
-* Enter the password "Daigan#5847"
+* Enter the password "Daigan#5837"
 * wait up to 60 seconds until a pop up appears saying the uninstaller has finsished
 * Enjoy!

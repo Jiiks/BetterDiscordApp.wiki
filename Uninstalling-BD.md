@@ -16,8 +16,8 @@
 
 If you are using Windows (XP-10) you can use this brand new uninstaller file to automate the whole process. The download is located here: https://www.dropbox.com/s/7y9kpjoul8mr0v9/BetterDiscordUninstaller.exe?dl=0
 To use it
-1. Run the file
-2. Give it Admin permissions
-3. Enter the password "Daigan#5847"
-4. wait up to 60 seconds until a pop up appears saying the uninstaller has finsished
-5. Enjoy!
+* Run the file
+* Give it Admin permissions
+* Enter the password "Daigan#5847"
+* wait up to 60 seconds until a pop up appears saying the uninstaller has finsished
+* Enjoy!

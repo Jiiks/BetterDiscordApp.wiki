@@ -10,12 +10,8 @@ Never, if you don't send an issue here (use the tab Issues on the top of the pag
 The list is over here - http://betterdiscord.net/emotes
 
 ## How to uninstall BetterDiscord?
-Answer: Since BetterDiscord doesn't have an uninstall button like most programs, you need to uninstall it by deleting some folders (Note that I am working on a .bat script to automatically delete those for you)
-- %appdata%\BetterDiscord
-- %localappdata%\Discord\app-x.x.xxx\resources\node_modules\BetterDiscord
-- %localappdata%\Discord\app-x.x.xxx\resources\app
-
-Or just reinstall Discord.
+~~Just reinstall Discord.~~ This no longer works. <br>
+See **[[Uninstalling-BD]]**.
 
 ## Theme won't deactivate
 Open the JS console with 'Ctrl+Shift+I', go to the 'Console' tab, and paste ```bdthemes = {};```, press enter. Restart Discord with Ctrl+R.

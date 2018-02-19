@@ -2,9 +2,9 @@
 
 This wiki tries to provide help with installation, fixing errors and doing cool stuff with BetterDiscord.
 
-###**Do not go to the official Discord channels for support on BetterDiscord features.**
+### **Do not go to the official Discord channels for support on BetterDiscord features.**
 
-###**Do not come to the BetterDiscord channel for support on 3rd party plugins.**
+### **Do not come to the BetterDiscord channel for support on 3rd party plugins.**
 
 **Do not come to the BetterDiscord channel for support until you've read the [FAQ](https://github.com/Jiiks/BetterDiscordApp/wiki/FAQ).**
 
@@ -14,8 +14,8 @@ Remember this is a community project, if you find an issue with BetterDiscord, t
 
 If there is an error you get that is not listed here, try to put a new issue here or come to our channel.
 
-[BetterDiscord Channel](http://discord.gg/0Tmfo5ZbORCRqbAd)
-
+[BetterDiscord Channel](http://discord.gg/0Tmfo5ZbORCRqbAd)   
+[Second support Channel](https://discord.gg/2HScm8j)
 ### Core Maintainers
 * Jiiks
 

@@ -75,7 +75,8 @@ The best theme for funposting. Also removes the emoji button, and lets you green
 			
 		
 # Witcher 3		
-A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6) screenshot album [link](http://imgur.com/a/Y5cg2)
+A dark Witcher 3 theme [Download Now!](http://bit.ly/23UkDM6) screenshot album [link](http://imgur.com/a/Y5cg2)   
+NOTE: this is no longer Maintained, currently you have to put [this CSS](https://raw.githubusercontent.com/AlexFlipnote/Discord_Theme/master/assets/transparent.css) in the "Custom CSS" Tab, "Update' & "Save" to see the Back-Round  
 		
 ![Screenshot](http://bit.ly/21gUuXE)		
 		

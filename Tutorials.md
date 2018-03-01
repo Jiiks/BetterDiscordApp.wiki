@@ -41,11 +41,11 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 
 # Creating a theme
 Check out a theme template https://gist.github.com/Jiiks/7b51de08cb8118682df8
-##Getting Started
+## Getting Started
 First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like. Requires this file extension to work! <b>.theme.css</b> 
 ![](http://i.imgur.com/yuzw10X.png)
 
-##Meta tag
+## Meta tag
 ![](http://i.imgur.com/8teLZgf.png)  
 But wait you say. It hasnt appeared in the theme menu? Yes this is normal. Before you get started on your css rules you need to add a meta line to your theme that tells BetterDiscord about it.
 By adding the following line

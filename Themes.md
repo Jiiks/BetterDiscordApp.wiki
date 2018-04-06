@@ -134,6 +134,6 @@ Milky Way
 
 Background Image: http://www.freehdimages.in/uploads/large/desktop-beautiful-planet-pics-wallpaper.jpg
 
-![Screenshot](https://cdn.discordapp.com/attachments/430391719587217414/431808668950855691/Screenshot.png)
+![Screenshot](https://cdn.discordapp.com/attachments/430391719587217414/431810788408164352/Screenshot.png)
 
 Download: https://drive.google.com/file/d/1jlDUytYUbCQwyBc7ZGILP2SrPzJ7Sf0v/view?usp=sharing

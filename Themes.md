@@ -128,12 +128,3 @@ A dark, compact discord theme. Designed for use with Discord's dark theme.
 [Source](https://github.com/ObserverOfTime/Discord-Nihilism-Theme) & [Downloads](https://github.com/ObserverOfTime/Discord-Nihilism-Theme/blob/master/README.md#how-to-install)
 
 ![Screenshot](https://raw.githubusercontent.com/ObserverOfTime/Discord-Nihilism-Theme/master/images/windows-screen.png)
-
-# Galaxy
-Milky Way
-
-Background Image: http://www.freehdimages.in/uploads/large/desktop-beautiful-planet-pics-wallpaper.jpg
-
-![Screenshot](https://cdn.discordapp.com/attachments/430391719587217414/431810788408164352/Screenshot.png)
-
-Download: https://drive.google.com/file/d/1jlDUytYUbCQwyBc7ZGILP2SrPzJ7Sf0v/view?usp=sharing

@@ -72,6 +72,12 @@ Discord is Node.js and Chromium as one. BetterDiscord plugins can use all built-
 - Darwin (macOS) 64-bit with Electron 1.6 (Node.js API version 53)
 - Linux 64-bit with Electron 1.6 (Node.js API version 53)
 
+For Discord Canary (and likely PTB and stable soon) you'll need binaries for these platforms:
+
+- Windows 32-bit with Electron 2.0 (Node.js API version 57)
+- Darwin (macOS) 64-bit with Electron 2.0 (Node.js API version 57)
+- Linux 64-bit with Electron 2.0 (Node.js API version 57)
+
 ### Plugins are susceptible to throttling
 
 By default, Discord will throttle plugins when it is minimised or otherwise not visible onscreen. Currently there are no in-plugin workarounds for this. Throttling is the same as Chromium, functions like `setInterval` and `setTimeout` will be throttled to at least 1000ms.

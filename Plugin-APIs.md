@@ -4,34 +4,28 @@ IMPORTANT: Name your plugins `*.plugin.js` or they won't load.
 
 ## Building a plugin
 
-Take a look at the [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafcd08956) for a template.
+Take a look at this prototypal [Example Plugin](https://gist.github.com/Jiiks/71edd5af0beafcd08956) or this class based [Example](https://gist.github.com/rauenzi/e5f4d02fc3085a53872b0236cd6f8225) for a template.
 
 Checkout some of the plugins from the official [BetterDiscord repository](https://github.com/Jiiks/BetterDiscordApp/blob/master/Plugins).
 
 Currently available [BdApi](https://github.com/Jiiks/BetterDiscordApp/blob/master/dev/js/12api.js) functions:
 
 ```js
-// Join a server with invite code
-BdApi.joinServer("code");
 // Inject CSS to `head` element with identifier, don't forget to remove it on stop
-BdApi.injectCSS("id", "css");
+BdApi.injectCSS(id, css);
+
 // Clear your CSS
-BdApi.clearCSS("id");
+BdApi.clearCSS(id);
+
 // Interact with other plugins
-BdApi.getPlugin("name");
-// Currently pointless since the ipc doesn't have any backend returns
-BdApi.getIpc();
+BdApi.getPlugin(pluginName);
+
 // Get the BetterDiscord core module
 BdApi.getCore();
-// Attempts to return userid by username
-BdApi.getUserIdByName("name");
-// Attempts to return username by userid
-BdApi.getUserNameById("id");
-// Displays a simple alert box, will be moved to BdApi.alert("title", "content") soon
-Core.prototype.alert("title", "text");
 
 // Save some information to disk (as JSON)
 bdPluginStorage.set(pluginName, key, value);
+
 // Get the stored information
 bdPluginStorage.get(pluginName, key);
 ```
@@ -41,7 +35,7 @@ bdPluginStorage.get(pluginName, key);
 Some plugin developers have written their own libraries for developing plugins (some functions, such as monkey patching and accessing Discord's webpack modules are built into BDv2):
 
 - [Lib Discord Internals](https://github.com/samogot/betterdiscord-plugins/tree/master/v2/1Lib%20Discord%20Internals) \[1]
-- [Zere's Plugin Library](https://github.com/rauenzi/BetterDiscordAddons/blob/master/Plugins/PluginLibrary.js) \[1]
+- [Zere's Plugin Library](https://github.com/rauenzi/BetterDiscordAddons/blob/master/Plugins/PluginLibrary.js) \[1] ([Documentation](https://rauenzi.github.io/BetterDiscordAddons/docs/))
 - [BDfunctionsDevilBro](https://github.com/mwittrien/BetterDiscordAddons/blob/master/Plugins/BDfunctionsDevilBro.js) \[2]
 
 \[1] Licensed under the MIT license  
@@ -55,14 +49,13 @@ There can be multiple files in the BetterDiscord plugins directory, but to preve
 
 ### Plugins require a special header
 
-BetterDiscord requires two lines at the beginning of a plugin file to identify it:
+BetterDiscord requires one line at the beginning of a plugin file to identify it:
 
 ```js
 //META{"name":"testPlugin"}*//
-function testPlugin() {}
 ```
 
-Without these, your plugin will not be identified by BD properly and will not show up in the list.
+Be sure that `testPlugin` matches the variable name defined in the file. Without this, your plugin will not be identified by BD properly and will not show up in the list.
 
 ### Discord isn't just a browser
 
@@ -84,4 +77,4 @@ By default, Discord will throttle plugins when it is minimised or otherwise not 
 
 ### Add namespaces to your events
 
-When listening on events like `$(document).on('dblclick', ...)`, use a namespace such as `$(document).on('dblclick.myplugin', ...)` in order to easily unload all events with `$(document).off('dblclick.myplugin')` without affecting Discord and other plugins.
+When using jQuery and listening on events like `$(document).on('dblclick', ...)`, use a namespace such as `$(document).on('dblclick.myplugin', ...)` in order to easily unload all events with `$(document).off('dblclick.myplugin')` or `$(document).off('*.myplugin')` without affecting Discord and other plugins.

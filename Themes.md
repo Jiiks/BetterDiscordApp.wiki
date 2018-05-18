@@ -51,7 +51,7 @@ Changes Discord's main colors to purple! Download: [Github](https://raw.githubus
 # Twitchcord new   
 Plugin enhanced! Download: [Github](https://github.com/twitchcord/twitchcord) 
 
-![Screenshot](https://camo.githubusercontent.com/417ee21fb8362d177c1859f7ab74ecb8e3379fae/68747470733a2f2f7777772e747769746368636f72642e636f6d2f696d616765732f707265762d352e706e67)
+Screenshot (no longer up)
 
 # Discord XP		
 Adds a nostalgic XP bar on top of Discord! Download: [Github](https://raw.githubusercontent.com/Bluscream/BetterDiscord-Themes/master/XP.theme.css)
@@ -128,3 +128,5 @@ A dark, compact discord theme. Designed for use with Discord's dark theme.
 [Source](https://github.com/ObserverOfTime/DiscordThemes/tree/master/NewNihilism) & [Downloads](https://github.com/ObserverOfTime/DiscordThemes/tree/master/NewNihilism#installation)
 
 ![Screenshot](https://observeroftime.github.io/DiscordThemes/NewNihilism/img/desktop-preview.png)
+
+You can check more themes out at the theme repo [here.](https://discordapp.com/invite/0Tmfo5ZbOR8bKrMJ)

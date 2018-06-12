@@ -1,1 +1,0 @@
-![https://www.yenisafak.com/spor/en-etkileyici-besinci-stadyum-galatasarayin-2709256](https://www.yenisafak.com/spor/en-etkileyici-besinci-stadyum-galatasarayin-2709256)

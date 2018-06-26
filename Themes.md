@@ -11,7 +11,7 @@ once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)
 # Enhanced Discord
 A better looking Discord! Up to date and easy to customize. Download: [lastest version](https://github.com/codedotspectra/enhanceddiscord)
 
-![screenshot](https://preview.ibb.co/eeng9o/comparaison3.jpg)
+![screenshot](https://i.imgur.com/H2DXbDA.png)
 
 # Nova			
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)		      	

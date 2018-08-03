@@ -1,3 +1,7 @@
+**This page is outdated, you should head to the [Discord server](https://discord.gg/0Tmfo5ZbORCRqbAd) if you want to get some themes.**
+
+---
+
 **This page serves a purpose as a list for all known BetterDiscord themes.**			
 **If you want yours in here just edit the page yourself and add it!**			
 **Note: Make sure your .css works before adding any themes on here**			
@@ -7,11 +11,6 @@ To add a theme/style you can either, edit the css for a few lines of css code or
 
 #####  [How to save Theme's](https://imgur.com/a/tfiXy) from GitHub 	
 once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)	
-
-# Enhanced Discord
-A better looking Discord! Up to date and easy to customize. Download: [lastest version](https://github.com/codedotspectra/enhanceddiscord)
-
-![screenshot](https://i.imgur.com/H2DXbDA.png)
 
 # Nova			
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)		      	

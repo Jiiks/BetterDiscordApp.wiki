@@ -10,12 +10,7 @@
 To add a theme/style you can either, edit the css for a few lines of css code or for much bigger themes you can add the `THEME.css` to `C:\Users\NAME\AppData\Roaming\BetterDiscord\themes` in Windows, `~/Library/Preferences/BetterDiscord/themes` in OSX, or where ever the `BetterDiscord` folder is located,  fully close down discord, reopen and click the theme you want in the settings.		
 
 #####  [How to save Theme's](https://imgur.com/a/tfiXy) from GitHub 	
-once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)	
-
-# Enhanced Discord		
-An enhanced version of discord ! Download: [Up to date](https://github.com/codedotspectra/enhanceddiscord)			
-
-![Screenshot](https://i.imgur.com/8NHBSPJ.jpg)	
+once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)		
 
 # Nova			
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)		      	

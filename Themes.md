@@ -1,4 +1,4 @@
-**This page is outdated, you should head to the [Discord server](https://discord.gg/0Tmfo5ZbORCRqbAd) if you want to get some themes.**
+**This page is outdated, you should head to the [Discord server](https://discord.gg/0Tmfo5ZbORCRqbAd) (or the [second server](https://discord.gg/2HScm8j)) if you want to get some themes.**
 
 ---
 

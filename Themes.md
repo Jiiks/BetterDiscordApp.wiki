@@ -12,6 +12,11 @@ To add a theme/style you can either, edit the css for a few lines of css code or
 #####  [How to save Theme's](https://imgur.com/a/tfiXy) from GitHub 	
 once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)		
 
+# Discord Enhanced	
+A better looking discord, up to date and easy to customize . Download: [latest version](https://github.com/codedotspectra/enhanceddiscord)		      	
+
+![Screenshot](https://i.imgur.com/8NHBSPJ.jpg)		
+
 # Nova			
 A relaxing theme specifically designed for your viewing pleasures. Download: [latest version](https://github.com/DinosParkour/discord-theme/releases)		      	
 

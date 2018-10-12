@@ -13,7 +13,7 @@ To add a theme/style you can either, edit the css for a few lines of css code or
 once you get the RAW CSS Code; right click & select "save as.."	(`Ctrl` + `S`)		
 
 # Discord Neutron
-A better looking discord, up to date and easy to customize . Download: [latest version](https://github.com/codedotspectra/discordneutron)		      	
+A better looking discord, up to date and easy to customize . Download: [latest version](https://codedotspectra.github.io/neutron/)		      	
 
 ![Screenshot](https://i.imgur.com/zFes4Fn.jpg)		
 

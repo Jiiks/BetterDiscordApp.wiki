@@ -35,7 +35,7 @@ bdPluginStorage.get(pluginName, key);
 Some plugin developers have written their own libraries for developing plugins (some functions, such as monkey patching and accessing Discord's webpack modules are built into BDv2):
 
 - [Lib Discord Internals](https://github.com/samogot/betterdiscord-plugins/tree/master/v2/1Lib%20Discord%20Internals) \[1]
-- [Zere's Plugin Library](https://github.com/rauenzi/BetterDiscordAddons/blob/master/Plugins/PluginLibrary.js) \[1] ([Documentation](https://rauenzi.github.io/BetterDiscordAddons/docs/))
+- [Zere's Plugin Library](https://github.com/rauenzi/BDPluginLibrary) \[1] ([Documentation](https://rauenzi.github.io/BDPluginLibrary/docs/))
 - [BDfunctionsDevilBro](https://github.com/mwittrien/BetterDiscordAddons/blob/master/Plugins/BDfunctionsDevilBro.js) \[2]
 
 \[1] Licensed under the MIT license  

@@ -34,18 +34,16 @@ bdPluginStorage.get(pluginName, key);
 
 Some plugin developers have written their own libraries for developing plugins (some functions, such as monkey patching and accessing Discord's webpack modules are built into BDv2):
 
-- [Lib Discord Internals](https://github.com/samogot/betterdiscord-plugins/tree/master/v2/1Lib%20Discord%20Internals) \[1]
-- [Zere's Plugin Library](https://github.com/rauenzi/BDPluginLibrary) \[1] ([Documentation](https://rauenzi.github.io/BDPluginLibrary/docs/))
-- [BDfunctionsDevilBro](https://github.com/mwittrien/BetterDiscordAddons/blob/master/Plugins/BDfunctionsDevilBro.js) \[2]
-
-\[1] Licensed under the MIT license  
-\[2] Not licensed
+Name                    | Source                | Documentation         | License
+------------------------|-----------------------|-----------------------|------------
+Lib Discord Internals   | https://github.com/samogot/betterdiscord-plugins/tree/master/v2/1Lib%20Discord%20Internals | | [MIT](https://github.com/samogot/betterdiscord-plugins/blob/master/LICENSE)
+Zere's Plugin Library   | https://github.com/rauenzi/BDPluginLibrary | https://rauenzi.github.io/BDPluginLibrary/docs/ | [MIT](https://github.com/rauenzi/BDPluginLibrary/blob/master/LICENSE)
 
 ## Details
 
 ### Plugins are limited to one file
 
-There can be multiple files in the BetterDiscord plugins directory, but to prevent junk and prevent future collisions, it is best practice to include your entire plugin within one file.
+There can be multiple files in the BetterDiscord plugins directory, but to prevent junk and prevent future collisions, it is best practice to include your entire plugin within one file. You can use [webpack](https://webpack.js.org) or any other JS module bundler to combine multiple source files and any dependencies into a single file.
 
 ### Plugins require a special header
 
@@ -59,17 +57,11 @@ Be sure that `testPlugin` matches the variable name defined in the file. Without
 
 ### Discord isn't just a browser
 
-Discord is Node.js and Chromium as one. BetterDiscord plugins can use all built-in Node.js functions and modules. It is possible to include pure JS modules within your plugin using [webpack](https://webpack.js.org) or any other JS module bundler. Native modules will work, but are not supported (at least until BDv2 is released) and you'll have to compile and distribute binaries for the following platforms:
+Discord is Node.js and Chromium as one. BetterDiscord plugins can use all built-in [Node.js](https://nodejs.org/docs/latest-v10.x/api/) and [Electron](https://github.com/electron/electron/tree/v4.0.8/docs) modules. It is possible to include pure JS modules within your plugin using [webpack](https://webpack.js.org) or any other JS module bundler. Native modules will work, but are not supported (at least until BDv2 is released) and you'll have to compile and distribute binaries for the following platforms:
 
-- Windows 32-bit with Electron 1.6 (Node.js API version 53)
-- Darwin (macOS) 64-bit with Electron 1.6 (Node.js API version 53)
-- Linux 64-bit with Electron 1.6 (Node.js API version 53)
-
-For Discord Canary (and likely PTB and stable soon) you'll need binaries for these platforms:
-
-- Windows 32-bit with Electron 2.0 (Node.js API version 57)
-- Darwin (macOS) 64-bit with Electron 2.0 (Node.js API version 57)
-- Linux 64-bit with Electron 2.0 (Node.js API version 57)
+- Windows 32-bit with Electron 4.0.8 (Node.js API version 69)
+- Darwin (macOS) 64-bit with Electron 4.0.8 (Node.js API version 69)
+- Linux 64-bit with Electron 4.0.8 (Node.js API version 69)
 
 ### Plugins are susceptible to throttling
 

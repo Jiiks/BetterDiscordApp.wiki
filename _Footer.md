@@ -1,1 +1,1 @@
-no u
+cs go

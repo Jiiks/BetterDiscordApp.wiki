@@ -1,3 +1,1 @@
-no u
-
-bruh moment
+subscribe to pewdiepie

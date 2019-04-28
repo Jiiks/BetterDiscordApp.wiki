@@ -1,2 +1,2 @@
-**_eat hoes and pus_**
+**_eat hoes and puss_**
 ***

@@ -1,3 +1,11 @@
+##### BandagedBD
+###### Windows and Mac
+Re-run the installer program to uninstall BetterDiscord
+
+###### Linux
+`betterdiscordctl uninstall`
+
+##### Original BetterDiscord
 ###### Windows:
 * Navigate to `%AppData%\discord[branch]\<version>\modules\discord_desktop_core`
 * or run `cmd /c echo module.exports = require('./core.asar'); > %appdata%\discord\0.0.300\modules\discord_desktop_core\index.js`

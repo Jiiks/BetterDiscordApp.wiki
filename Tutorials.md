@@ -1,31 +1,27 @@
+## Linux Installation
+> The instructions below is outdated.  
+> You should use [`betterdiscordctl`](https://github.com/bb010g/betterdiscordctl/) instead
 
+#### Prerequisites:
+- NodeJS Legacy  
+  `sudo apt install nodejs-legacy`
+- NPM  
+  `sudo apt install npm`
+- [Electron](http://electron.atom.io/releases/)
 
-# Linux Installation
-
-Prerequisites:
-- NPM
- `sudo apt install npm`
-- Electron
-http://electron.atom.io/releases/
-- NodeJS Legacy
-`sudo apt install nodejs-legacy`
-
-Installation:
- 
-1. Clone the repository 
-`git clone https://github.com/Jiiks/BetterDiscordApp.git`
-2. Build the installer
-`cd BetterDiscordApp/Installers/Electron && npm install`
-3. Open the installer
-`sudo ./node_modules/.bin/electron ./src`
+#### Installation:
+1. Clone the repository  
+   `git clone https://github.com/Jiiks/BetterDiscordApp.git`
+2. Build the installer  
+   `cd BetterDiscordApp/Installers/Electron && npm install`
+3. Open the installer  
+   `sudo ./node_modules/.bin/electron ./src`
 4. Click abort in the installer when the installation is finished, it is a placeholder.
 
-Post Installation:
-
+#### Post Installation:
 - Rename Utils.js to utils.js in the BetterDiscord installation directory
 
-# Remove unnecessary files
-
+#### Remove unnecessary files
 If you installed manually you may end up having way more files in your Discord folder then you need.
 
 In the folder `%localappdata%\Discord\app-x.x.xxx\resources\node_modules\BetterDiscord` you'll only need these files:
@@ -39,13 +35,17 @@ and in the folder `%localappdata%\Discord\app-<VERSION>\resources\node_modules\B
 * Utils.js
 
 
-# Creating a theme
+## Creating a theme
+> Some parts of this instruction is oudated.  
+> Updated technical informations are available [here](https://github.com/rauenzi/BetterDiscordApp/wiki/Creating-Themes)
+
 Check out a theme template https://gist.github.com/Jiiks/7b51de08cb8118682df8
-## Getting Started
+
+#### Getting Started
 First thing to do is to create your theme css file using your editor of choice (N++ is shown) in `%appdata%\BetterDiscord\Themes`. Name it what you like. Requires this file extension to work! <b>.theme.css</b> 
 ![](http://i.imgur.com/yuzw10X.png)
 
-## Meta tag
+#### Meta tag
 ![](http://i.imgur.com/8teLZgf.png)  
 But wait you say. It hasnt appeared in the theme menu? Yes this is normal. Before you get started on your css rules you need to add a meta line to your theme that tells BetterDiscord about it.
 By adding the following line
@@ -54,7 +54,7 @@ By adding the following line
 ![](http://i.imgur.com/iYVybAk.png)  
 Make sure to enable your theme.
 
-##Writing the theme
+#### Writing the theme
 Under the <b>Meta</b> tag you can start writing your CSS. Now to continue with the tutorial you need to have a reasonable knowledge of how to write css styling rules. If you dont there are some good tutorials http://www.w3schools.com/css/default.asp and https://www.codecademy.com/learn/web
 The desktop discord client on both windows and mac (no native linux so far) is basically just a packaged up version of the Chromium Browser called Electron and it still has development features turned on.
 

@@ -1,5 +1,5 @@
 ## Linux Installation
-> The instructions below is outdated.  
+> The instructions below are outdated.  
 > You should use [`betterdiscordctl`](https://github.com/bb010g/betterdiscordctl/) instead
 
 #### Prerequisites:

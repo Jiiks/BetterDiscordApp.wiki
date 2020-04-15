@@ -1,1 +1,0 @@
-![**KILLERSANS**](https://99px.ru/sstorage/53/2018/06/tmb_230928_672988.jpg)

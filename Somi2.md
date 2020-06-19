@@ -1,0 +1,1 @@
+![](https://www.wallpapermaiden.com/wallpaper/39827/download/1920x1080/koshimizu-sachiko-the-idolmaster-cinderella-girls-purple-hair-lying-down-sleepy-anime.jpeg)
